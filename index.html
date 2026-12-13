@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chakre is Chilling — travel stories, nature and hidden destinations across Nepal.">
+<title>Chakre is Chilling | Chakra Bahadur Aryal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#20332b;--muted:#68766e;--cream:#f5f3ec;--green:#526b55;--line:#dfe3d9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:"Playfair Display",serif;font-size:23px;font-weight:600;letter-spacing:-.5px}.navlinks{display:flex;gap:30px;font-size:13px;color:#526158}.navlinks a:hover{color:#9b7047}
+.hero{min-height:650px;border-radius:5px;overflow:hidden;position:relative;background:linear-gradient(90deg,rgba(14,35,27,.68),rgba(14,35,27,.12)),url('https://commons.wikimedia.org/wiki/Special:FilePath/160315-019%20View%20from%20Poon%20Hill.jpg?width=2000') center/cover;display:flex;align-items:center;color:white}.hero-copy{padding:70px 8%;max-width:700px}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:700}.hero h1{font:500 clamp(48px,7vw,82px)/1.08 "Playfair Display",serif;margin:22px 0}.hero p{font-size:16px;line-height:1.8;max-width:470px;color:#f0f2ed}.btn{display:inline-block;margin-top:22px;padding:14px 23px;background:#f5f3ec;color:#263a30;font-size:12px;font-weight:700;letter-spacing:.5px;border-radius:2px}.section{padding:100px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 48px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:2.5px;color:#8a795e;font-weight:700}.section h2{font:500 clamp(34px,4vw,48px) "Playfair Display",serif;margin:12px 0 16px}.section-head p,.about p{color:var(--muted);line-height:1.9;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.place{background:#fff}.place img{width:100%;height:260px;object-fit:cover;display:block}.place div{padding:22px}.place small{color:#927d5f;text-transform:uppercase;letter-spacing:1.5px;font-size:10px}.place h3{font:500 24px "Playfair Display",serif;margin:9px 0}.place p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about img{width:100%;height:520px;object-fit:cover}.about h2{font:500 clamp(36px,4vw,50px) "Playfair Display",serif;margin:12px 0}.name{font:600 29px "Playfair Display",serif;margin:24px 0 0}.nickname{font:500 25px "Dancing Script",cursive;color:#8a795e;margin-top:2px}
+.quote{background:#e8ebe1;text-align:center;padding:75px 20px}.quote p{font:italic 28px/1.5 "Playfair Display",serif;max-width:760px;margin:0 auto}.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px}.gallery img{width:100%;height:100%;object-fit:cover}.gallery img:first-child{grid-row:span 2}
+.contact{text-align:center;background:#293e33;color:#f7f5ee;padding:85px 20px}.contact p{color:#d4ddd4;line-height:1.8}.contact .btn{margin:10px 7px;background:#f5f3ec}.contact .outline{background:transparent;border:1px solid #d8e0d6;color:white}
+footer{padding:25px 0;color:#78847c;font-size:11px;display:flex;justify-content:space-between}
+
+.journal-intro{max-width:720px;margin:0 auto 42px;text-align:center}
+.journal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.story{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.story img{width:100%;height:215px;object-fit:cover}
+.story-body{padding:23px;display:flex;flex-direction:column;flex:1}
+.story-meta{font-size:10px;text-transform:uppercase;letter-spacing:1.6px;color:#927d5f}
+.story h3{font:500 25px/1.25 "Playfair Display",serif;margin:12px 0}
+.story p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 18px}
+.story-note{font-size:11px;color:#8b938b;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+@media(max-width:750px){.journal-grid{grid-template-columns:1fr}.story img{height:230px}}
+
+@media(max-width:750px){.navlinks{gap:13px;font-size:11px}.brand{font-size:19px}.hero{min-height:570px}.cards{grid-template-columns:1fr}.place img{height:240px}.about{grid-template-columns:1fr;gap:30px}.about img{height:360px}.section{padding:70px 0}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery img:first-child{grid-row:auto}.gallery img:last-child{display:none}footer{gap:15px;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="#">Chakre is Chilling.</a><div class="navlinks"><a href="#destinations">Explore</a><a href="#about">About</a><a href="#stories">Stories</a><a href="#gallery">Gallery</a><a href="#contact">Connect</a></div></nav>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">A little closer to nature</div><h1>Finding stories<br>along the way.</h1><p>Exploring Nepal's natural beauty, quiet trails, mountain views, local culture and the hidden places that make every journey special.</p><a class="btn" href="#destinations">EXPLORE NEPAL&nbsp; ↗</a></div></section>
+<section class="section" id="destinations"><div class="section-head"><div class="kicker">The journey begins</div><h2>Places that stay with you.</h2><p>From peaceful lakes to mountain trails, Nepal is full of places waiting to be discovered.</p></div>
+<div class="cards">
+<article class="place"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/160313-055%20Machhapuchhare%2C%20view%20from%20Tadapani.jpg?width=1000" alt="Himalayan mountains"><div><small>Mountains · Adventure</small><h3>Machhapuchhre & Annapurna</h3><p>Big skies, quiet trails and the kind of views that make you pause.</p></div></article>
+<article class="place"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/ShreeAntu%20danda.jpg?width=1000" alt="Green valley landscape"><div><small>Nature · Escape</small><h3>Ilam & the Green Hills</h3><p>Slow down, take the scenic route and find beauty off the usual path.</p></div></article>
+<article class="place"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Beautiful%20RARA%20Lake.jpg?width=1000" alt="Peaceful lake"><div><small>Water · Calm</small><h3>Rara & Begnas Lakes</h3><p>Gentle mornings, reflections on the water and time to simply be.</p></div></article>
+</div></section>
+<section class="section" id="about"><div class="about"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Swayambhunath%20Stupa%20-Kathmandu%20Nepal-0336.jpg?width=1400" alt="Mountain landscape"><div><div class="kicker">A little about me</div><h2>Curious by nature.<br>Chilling by choice.</h2><p>Hey, I'm a travel enthusiast who loves exploring Nepal's natural beauty, mountains, culture and hidden destinations. I’m a jolly person who enjoys being around nature, discovering new places, exploring technology and connecting with people.</p><p>This little corner of the internet is where those interests meet — a place to share the journeys, moments and stories collected along the way.</p><div class="name">Chakra Bahadur Aryal</div><div class="nickname">(Aayush Aryal)</div></div></div></section>
+
+<section class="section" id="stories">
+  <div class="journal-intro">
+    <div class="kicker">The travel journal</div>
+    <h2>Stories beyond the photographs.</h2>
+    <p>Some journeys are remembered through the roads we take, the people we meet and the little moments in between. This is a space for travel notes, personal stories and reflections from Nepal.</p>
+  </div>
+  <div class="journal-grid">
+    <article class="story">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/160315-019%20View%20from%20Poon%20Hill.jpg?width=1000" alt="Annapurna mountain panorama from Poon Hill">
+      <div class="story-body">
+        <div class="story-meta">Mountain notes · Nepal</div>
+        <h3>When the mountains make you pause</h3>
+        <p>There is something about watching the first light touch the Himalayan peaks. The hills grow quiet, the sky slowly changes colour, and for a moment the rush of everyday life feels very far away. Some views stay with you long after the journey ends.</p>
+        <div class="story-note">A journal starter — personalise with your own memory.</div>
+      </div>
+    </article>
+    <article class="story">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Beautiful%20RARA%20Lake.jpg?width=1000" alt="Rara Lake in Nepal">
+      <div class="story-body">
+        <div class="story-meta">Lakeside reflections · Nepal</div>
+        <h3>A slower kind of day by the lake</h3>
+        <p>Not every adventure needs a packed schedule. Sometimes it is enough to follow a quiet trail, sit beside the water and watch the landscape reflect the changing sky. These are the simple moments that remind us why travelling matters.</p>
+        <div class="story-note">A journal starter — personalise with your own memory.</div>
+      </div>
+    </article>
+    <article class="story">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Swayambhunath%20Stupa%20-Kathmandu%20Nepal-0336.jpg?width=1000" alt="Swayambhunath Stupa in Kathmandu">
+      <div class="story-body">
+        <div class="story-meta">Culture & heritage · Kathmandu</div>
+        <h3>Where quiet moments meet old stories</h3>
+        <p>In Nepal, a journey can lead from a busy street to a peaceful courtyard, from the sound of city life to prayer flags moving gently in the breeze. Places of heritage hold layers of history, faith and everyday life worth taking time to notice.</p>
+        <div class="story-note">A journal starter — personalise with your own memory.</div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="quote"><p>“Sometimes the best plan is to take the road less travelled and see where it leads.”</p></section>
+<section class="section" id="gallery"><div class="section-head"><div class="kicker">Postcards & moments</div><h2>A glimpse of Nepal.</h2><p>From the Himalayas and forest trails to sacred stupas and quiet lakes, these are a few corners of Nepal I love.</p></div><div class="gallery">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Shey-Phoksundo%20Lake%20in%20Dolpa.jpg?width=1200" alt="Mountain peak">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nagarjun%20forest%20HDR.jpg?width=1000" alt="Forest">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Begnas%20Lake%20During%20Sunset.jpg?width=1000" alt="Lake and mountains">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mt.%20Amadablam%20and%20buddhist%20chorten%20on%20the%20way%20to%20Khumjung.jpg?width=1000" alt="Sunrise over hills">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bhorley%20waterfall%20of%20Dolakha%20and%20Tamakoshi%20river%20as%20seen%20from%20above.jpg?width=1000" alt="Forest trail">
+</div></section>
+<section class="contact" id="contact"><div class="kicker">Let's connect</div><h2 style="font:500 42px 'Playfair Display',serif;margin:14px 0">Good people. Great stories.</h2><p>Have a travel idea, a hidden place to recommend, or just want to say hello?<br>I'd love to connect.</p><a class="btn" href="https://wa.me/9779810131799" target="_blank" rel="noopener">WHATSAPP ME ↗</a><a class="btn outline" href="https://www.instagram.com/aayush_.aryal/" target="_blank" rel="noopener">INSTAGRAM ↗</a></section>
+<footer><span>© 2026 Chakre is Chilling</span><span>Made with curiosity & a love for nature.</span></footer>
+</div>
+</body>
+</html>
